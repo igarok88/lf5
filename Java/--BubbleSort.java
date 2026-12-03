@@ -32,6 +32,8 @@ public class BubbleSort {
 
             }
 
+            i--;
+
 
         } while (i > 0);
 
